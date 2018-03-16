@@ -1,4 +1,4 @@
-# Here is a list of filetypes that are currently associated with notepad++. Please create an issue to add new ones so they arnt missed.
+## Here is a list of filetypes that are currently associated with notepad++. Please create an issue to add new ones so they arnt missed.
 
 .txt
 .log
@@ -74,7 +74,7 @@
 .mak
 .md
 
-# File types that can not be assosiated
+## File types that can not be assosiated
 
 .cmd
 .bat
