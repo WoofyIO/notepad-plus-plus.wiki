@@ -6,4 +6,4 @@ In 2013 a trademark was filed by an individual (not a company) in France for the
 
 A couple of points... notepad++ was first released, and forked by the public, 10 years before this trademark came into effect and this trademark is only registered in France. The Notepad++ logo (icon) is included in the repo, and hence is also covered under GPL.
 
-NightRise LLC is a US LLC - and the trademark is not valid or registered in the US. Also there since the term Notepad++ was used in association with software (this GPL software), for 10 years before registration, the trademark is almost certainly unenforceable.
+NightRise LLC is a US LLC - and the trademark is not valid or registered in the US. Also since the term Notepad++ was used in association with software (this GPL software), for 10 years before registration, the trademark is almost certainly unenforceable.
