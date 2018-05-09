@@ -75,6 +75,17 @@
 .nfo
 .mak
 .md
+.ts
+.gp
+.scss
+.cif
+.cif_od
+.ins
+.res
+.lst
+.hkl
+.yml
+.dat
 
 # File types that can not be associated
 
